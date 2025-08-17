@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B1_M3_001 : La Présentation et la Méthodologie du Bulletin de Salaire</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0F172A; /* Deep Blue Night */
+            color: #E0E0E0; /* Cream text */
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 550px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 320px;
+            max-height: 420px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 380px;
+            }
+        }
+        .section-card {
+            background-color: #1E293B; /* Darker blue for cards */
+            border: 1px solid #334155; /* Subtle blue border */
+            padding: 2rem;
+            border-radius: 0.75rem;
+            box-shadow: 0 12px 20px -5px rgba(0, 0, 0, 0.5), 0 5px 10px -2px rgba(0, 0, 0, 0.3);
+        }
+        .definition-box {
+            background-color: #1E293B;
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+            border-left: 4px solid #FF69B4; /* Hot Pink for accent */
+        }
+        .flow-concept {
+            background-color: #334155; /* Medium dark blue for flow */
+            padding: 1rem 1.5rem;
+            border-radius: 0.5rem;
+            text-align: center;
+            font-weight: bold;
+            color: #E0E0E0;
+        }
+        .flow-arrow-icon {
+            color: #FF00FF; /* Fuchsia for vibrant arrow */
+            font-size: 2rem;
+            line-height: 1;
+        }
+        .bright-text {
+            color: #000000; /* Black text for bright backgrounds */
+        }
+        .bright-bg-orange-strong {
+            background-color: #FFA500; /* Strong Orange */
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+            font-weight: bold;
+        }
+        .bright-bg-fuchsia {
+            background-color: #FF00FF; /* Fuchsia */
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+            font-weight: bold;
+        }
+        .bright-bg-rose-violet {
+            background-color: #C71585; /* Rose-Violet */
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Chosen Palette: Custom Vibrant Luxury (Green removed, more pink/bordeaux/orange) -->
+    <!-- Colors: Fuchsia (#FF00FF), Rose-Violet (#C71585), Bordeaux (#8B0000), Orange (#FFA500), Yellow (#FFD700), Hot Pink (#FF69B4), Blue (#00BFFF) -->
+    <!-- Accent Colors for Charts (more vibrant tints/shades of main palette) -->
+
+    <div class="container mx-auto p-4 md:p-8 max-w-6xl">
+
+        <header class="text-center my-12">
+            <h1 class="text-4xl md:text-6xl font-black text-transparent bg-clip-text bg-gradient-to-r from-[#FF00FF] via-[#FF69B4] to-[#FFA500] mb-4">Le Bulletin de Salaire</h1>
+            <p class="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto">B1_M3_001 : Présentation et Méthodologie du Bulletin de Salaire</p>
+            <p class="text-md text-gray-400 mt-4">Conçu par <span class="font-bold text-[#FF00FF]">Mathilde Martine PAISLEY</span></p>
+        </header>
+
+        <section class="my-16 section-card">
+            <h2 class="text-3xl font-bold text-center mb-2 text-[#FF00FF]">Introduction : Au Cœur de la Paie</h2>
+            <p class="text-center text-gray-400 mb-12 max-w-2xl mx-auto">Le bulletin de salaire est le document clé qui récapitule la rémunération d'un salarié. Sa compréhension, sa collecte et sa bonne élaboration sont fondamentales pour tout gestionnaire de paie. Ce module vous guide à travers sa méthodologie et ses subtilités.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="flow-concept">Collecte des Variables</div>
+                <div class="flow-concept">Calcul Précis</div>
+                <div class="flow-concept">Élaboration du Bulletin</div>
+            </div>
+            <p class="text-center text-gray-400 mt-8 max-w-2xl mx-auto">Ces étapes garantissent une paie juste et conforme à la législation.</p>
+        </section>
+
+        <hr class="my-16 border-gray-700">
+
+        <section class="my-20 section-card">
+            <h2 class="text-3xl font-bold text-center mb-8 text-[#FF00FF]">1. Les Normes de Présentation du Bulletin</h2>
+            <p class="text-center text-gray-400 mb-8 max-w-3xl mx-auto">Le bulletin de salaire est un document légal dont le formalisme est strictement encadré. Il doit contenir des mentions obligatoires et respecter un format précis, notamment avec l'introduction du bulletin simplifié.</p>
+
+            <h3 class="text-2xl font-bold mb-6 text-[#FF69B4]">Formalisme Imposé et Mentions Obligatoires</h3>
+            <div class="definition-box mb-8">
+                <p class="text-gray-300">L'<b>Article L3243-2 du Code du travail</b> impose la remise d'un bulletin de salaire. L'<b>Article R3243-1</b> détaille les mentions obligatoires. Depuis le 1er janvier 2018, le <b>bulletin de paie simplifié</b> (ou clarifié) est obligatoire pour tous les employeurs (Décret n° 2016-190 du 25 février 2016).</p>
+                <ul class="list-disc list-inside text-gray-300 space-y-1 mt-2">
+                    <li><b>Employeur :</b> Raison sociale, adresse, SIRET, code NAF/APE, convention collective.</li>
+                    <li><b>Salarié :</b> Nom, emploi, classification, période de travail, date de paiement.</li>
+                    <li><b>Rémunération :</b> Brute (salaire de base, accessoires), nature et volume du forfait (si applicable).</li>
+                    <li><b>Cotisations :</b> Assiette, taux, montant des cotisations salariales et patronales (regroupées par risque).</li>
+                    <li><b>Net :</b> Montant net imposable, prélèvement à la source (PAS), taux PAS, net à payer avant impôt, <b>montant net social</b>.</li>
+                    <li><b>Autres :</b> Retenues (acomptes, saisies), éléments s'ajoutant à la rémunération (frais de déplacement), dates de congés pris et indemnité, heures acquises au titre de la COR, prise en charge frais de transport.</li>
+                    <li><b>Mentions finales :</b> Incitation à conserver le bulletin (sans limitation de durée), mention du portail service-public.fr.</li>
+                </ul>
+                <p class="text-sm text-gray-500 mt-4">
+                    <b>Exemple :</b> Le bulletin de paie de Laurent, consultant web chez "Les Mini Vénère", doit clairement indiquer le SIRET de la société, son emploi de "consultant web", et le montant de son net social pour le mois.
+                </p>
+                <a href="https://www.service-public.fr/particuliers/vosdroits/F2275" target="_blank" class="text-[#00BFFF] hover:text-[#ADD8E6] underline text-sm">Service-public.fr - Bulletin de paie</a>
+            </div>
+
+            <h3 class="text-2xl font-bold mt-8 mb-6 text-[#FF69B4]">Le Bulletin Simplifié : Comprendre les Regroupements</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="concept-card bg-[#2A2A2A]">
+                    <p class="text-lg font-bold text-[#FFA500]">Objectif et Format</p>
+                    <p class="text-sm text-gray-300">Rendre le bulletin plus clair et informer sur le coût du travail. Il classe les mentions par <b>7 zones</b> (identification, salaire, cotisations, net à payer, net social, impôt, mentions finales). Les cotisations sont regroupées par risque (santé, retraite, chômage, etc.).</p>
+                </div>
+                <div class="concept-card bg-[#2A2A2A]">
+                    <p class="text-lg font-bold text-[#FFA500]">Différence avec le Bulletin Détaillé</p>
+                    <p class="text-sm text-gray-300">Le bulletin détaillé (ou classique) affiche chaque rubrique ligne par ligne, utilisé par le <b>gestionnaire de paie</b> pour le contrôle. Le bulletin simplifié, destiné au salarié, ne permet pas ce contrôle précis. L'arrêté du 31 janvier 2023 modifie les libellés et l'ordre. <a href="https://www.legifrance.gouv.fr/loda/id/JORFTEXT000047096915" target="_blank" class="text-[#00BFFF] hover:text-[#ADD8E6] underline">Légifrance - Arrêté du 31/01/2023</a></p>
+                </div>
+            </div>
+
+            <h3 class="text-2xl font-bold mt-8 mb-6 text-[#FF69B4]">Mentions Interdites et Sanctions</h3>
+            <div class="definition-box mb-8">
+                <p class="text-gray-300">Certaines mentions sont interdites pour protéger le salarié : celles relatives à l'exercice du <b>droit de grève</b> (doivent être libellées de manière neutre comme "absence non rémunérée") et celles relatives aux <b>mandats de représentation du personnel</b> (doivent figurer sur une fiche annexe). Le non-respect de ces dispositions est passible d'une amende de <b>450 €</b> par salarié concerné (Art. R3246-2 Code du travail).</p>
+            </div>
+        </section>
+
+        <hr class="my-16 border-gray-700">
+
+        <section class="my-20 section-card">
+            <h2 class="text-3xl font-bold text-center mb-8 text-[#FF00FF]">2. La Méthodologie de Réalisation d'un Bulletin de Salaire</h2>
+            <p class="text-center text-gray-400 mb-8 max-w-3xl mx-auto">La création d'un bulletin de salaire suit une méthodologie rigoureuse pour éviter les erreurs. Il s'agit d'un processus en plusieurs étapes, de la configuration de l'entreprise à la vérification finale.</p>
+
+            <h3 class="text-2xl font-bold mb-6 text-[#FF69B4]">Étape 1 : Paramétrage Global de l'Entreprise</h3>
+            <div class="definition-box mb-8">
+                <p class="text-gray-300">Avant de saisir les données individuelles, il faut configurer les éléments généraux de l'entreprise dans le logiciel de paie. Cela inclut :</p>
+                <ul class="list-disc list-inside text-gray-300 space-y-1 mt-2">
+                    <li><b>Taux d'accident du travail (AT)</b></li>
+                    <li><b>Effectif salarié</b> (détermine l'éligibilité à certaines cotisations comme le versement mobilité, le forfait social, le FNAL, le coefficient de réduction générale, la déduction TEPA, la contribution supplémentaire à l'apprentissage, la participation à l'effort de construction).</li>
+                    <li><b>Taux de versement mobilité</b> (ex-transport)</li>
+                    <li><b>Mutuelle santé obligatoire</b> (base, taux salarial et patronal, intégration dans la base CSG/CRDS et forfait social à 8%).</li>
+                    <li><b>Prévoyance supplémentaire</b> (base, taux salarial et patronal, intégration dans la base CSG/CRDS et forfait social à 8%).</li>
+                </ul>
+                <p class="text-sm text-gray-500 mt-4">
+                    <b>Exemple :</b> Mathilde Martine Paisley, pour "Les Mini Vénère", doit s'assurer que le taux d'AT de l'entreprise et l'effectif de 22 salariés sont correctement paramétrés pour que la réduction générale (coefficient 0,3234) et le versement mobilité (2%) soient bien appliqués.
+                </p>
+            </div>
+
+            <h3 class="text-2xl font-bold mt-8 mb-6 text-[#FF69B4]">Étape 2 : Saisie des Informations Individuelles du Salarié</h3>
+            <div class="definition-box mb-8">
+                <p class="text-gray-300">Une fois le paramétrage général effectué, on procède à la saisie des éléments spécifiques à chaque salarié, en suivant l'ordre du bulletin :</p>
+                <ul class="list-disc list-inside text-gray-300 space-y-1 mt-2">
+                    <li><b>Salaire de base</b></li>
+                    <li><b>Heures supplémentaires</b></li>
+                    <li><b>Primes</b></li>
+                    <li><b>Indemnité de congés payés</b></li>
+                    <li><b>Avantages en nature</b></li>
+                    <li><b>Retenues pour absence</b> (maladie, congés sans solde, etc.)</li>
+                    <li>Etc.</li>
+                </ul>
+                <p class="text-sm text-gray-500 mt-4">
+                    <b>Exemple :</b> Pour le bulletin de M. TROPIN, cadre à temps plein chez "Les Mini Vénère" (salarié de 22 salariés), Mathilde saisit son salaire de base (30 €/h), ses 5 heures supplémentaires majorées de 25%, et son taux de PAS de 13,50%.
+                </p>
+            </div>
+
+            <h3 class="text-2xl font-bold mt-8 mb-6 text-[#FF69B4]">Étape 3 : Vérification des Calculs et Ajustements</h3>
+            <div class="definition-box mb-8">
+                <p class="text-gray-300">Après la saisie, une vérification minutieuse des calculs est indispensable :</p>
+                <ul class="list-disc list-inside text-gray-300 space-y-1 mt-2">
+                    <li>Vérification des bases de calcul (TA/T1 et TB/T2).</li>
+                    <li>Calcul de la base CSG/CRDS ([salaire brut x 98,25%] + participation patronale mutuelle + participation patronale prévoyance).</li>
+                    <li>Vérification de la réduction générale et de la réduction sur les heures supplémentaires.</li>
+                    <li>Prise en compte des déductions (avantages en nature, saisies sur salaire, acomptes, participation titres restaurant) et des éléments à rajouter (frais repas, indemnités kilométriques, versement transport 50%).</li>
+                    <li>Vérification du <b>salaire net imposable</b> (salaire net + CSG non déductible + CRDS non déductible + participation patronale mutuelle).</li>
+                </ul>
+                <p class="text-sm text-gray-500 mt-4">
+                    <b>Exemple :</b> Pour M. CABOS, non-cadre à temps plein chez "Les Mini Vénère" (6 salariés), Mathilde doit calculer la réduction générale (coefficient 0,2035) et la saisie sur salaire (basée sur le net après PAS) pour une dette de 1 000 €.
+                </p>
+            </div>
+        </section>
+
+        <hr class="my-16 border-gray-700">
+
+        <section class="my-20 section-card">
+            <h2 class="text-3xl font-bold text-center mb-8 text-[#FF00FF]">3. Remise et Conservation du Bulletin de Salaire</h2>
+            <p class="text-center text-gray-400 mb-8 max-w-3xl mx-auto">La remise du bulletin de salaire est une obligation légale de l'employeur, et sa conservation est cruciale pour le salarié comme pour l'entreprise.</p>
+
+            <h3 class="text-2xl font-bold mb-6 text-[#FF69B4]">Modalités de Remise</h3>
+            <div class="definition-box mb-8">
+                <p class="text-gray-300">La dématérialisation du bulletin de paie est le principe depuis 2017. L'employeur peut le délivrer par voie <b>électronique</b>, l'accord du salarié étant présumé. Le salarié conserve le droit de s'y opposer à tout moment, et l'employeur doit l'en informer (au moins un mois avant la première émission électronique ou à l'embauche). L'intégrité et la confidentialité des données doivent être garanties.</p>
+                <p class="text-sm text-gray-500 mt-4">
+                    <b>Exemple :</b> Les consultants de "Les Mini Vénère" reçoivent leurs bulletins de salaire par voie électronique. Si Leny-Jad, consultante RH, s'oppose à ce format, Mathilde Martine Paisley devra lui fournir une version papier.
+                </p>
+            </div>
+
+            <h3 class="text-2xl font-bold mt-8 mb-6 text-[#FF69B4]">Durée de Conservation</h3>
+            <div class="definition-box mb-8">
+                <p class="text-gray-300">Selon l'<b>Article R3243-5 du Code du travail</b>, l'employeur est tenu de conserver les bulletins de paie (ou leur double) pendant une durée minimale de <b>5 ans</b>. Le Code de commerce exige quant à lui que les documents comptables, y compris les bulletins de paie, soient conservés pendant au moins <b>10 ans</b>.</p>
+                <p class="text-gray-300 mt-2">Il est fortement recommandé aux salariés de conserver leurs bulletins de salaire <b>à vie</b>, car ces documents sont essentiels pour faire valoir leurs droits à la retraite. L'employeur a l'obligation de fournir, sans limitation de durée, les certificats et attestations nécessaires aux salariés afin qu'ils puissent justifier de leurs droits lors du calcul de leur retraite.</p>
+                <p class="text-sm text-gray-500 mt-4">
+                    <b>Attention :</b> L'employeur n'est pas obligé de remettre un duplicata si le salarié a perdu son bulletin de salaire.
+                </p>
+                <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020612" target="_blank" class="text-[#00BFFF] hover:text-[#ADD8E6] underline text-sm">Légifrance - Article R3243-5 Code du travail</a>
+            </div>
+        </section>
+
+        <footer class="text-center mt-16 py-8 border-t border-gray-700">
+            <p class="text-gray-500">Infographie réalisée par Mathilde Martine PAISLEY. Données de visualisation à titre illustratif.</p>
+        </footer>
+
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const FONT_COLOR = '#E0E0E0'; /* Cream text for dark background */
+            const GRID_COLOR = '#334155'; /* Adapted to new blue night background */
+
+            // Updated color palette (no green, more random vibrant colors)
+            const vibrantColors = [
+                '#FF00FF',    // Fuchsia
+                '#FF69B4',    // Hot Pink
+                '#C71585',    // Rose-Violet
+                '#8B0000',    // Dark Red (Bordeaux)
+                '#FFA500',    // Orange
+                '#FFD700',    // Yellow (for specific highlights, with black text)
+                '#00BFFF',    // Deep Sky Blue
+                '#DA70D6',    // Orchid (lighter pink-purple)
+                '#FF4500',    // OrangeRed
+                '#DC143C'     // Crimson (deep red)
+            ];
+
+            let colorIndex = 0;
+            const getNextColor = () => {
+                const color = vibrantColors[colorIndex % vibrantColors.length];
+                colorIndex++;
+                return color;
+            };
+
+            const wrapLabel = (label) => {
+                const maxLength = 16;
+                if (label.length <= maxLength) {
+                    return label;
+                }
+                const words = label.split(' ');
+                const lines = [];
+                let currentLine = '';
+                words.forEach(word => {
+                    if ((currentLine + word).length > maxLength) {
+                        lines.push(currentLine.trim());
+                        currentLine = '';
+                    }
+                    currentLine += word + ' ';
+                });
+                lines.push(currentLine.trim());
+                return lines;
+            };
+            
+            const tooltipTitleCallback = (tooltipItems) => {
+                const item = tooltipItems[0];
+                let label = item.chart.data.labels[item.dataIndex];
+                if (Array.isArray(label)) {
+                    return label.join(' ');
+                } else {
+                    return label;
+                }
+            };
+
+            const defaultPlugins = {
+                legend: {
+                    labels: {
+                        color: FONT_COLOR,
+                        font: {
+                            size: 14
+                        }
+                    }
+                },
+                tooltip: {
+                    callbacks: {
+                        title: tooltipTitleCallback
+                    }
+                }
+            };
+
+            // Apply random vibrant colors to concept cards and flow elements
+            document.querySelectorAll('.flow-concept').forEach(element => {
+                element.style.backgroundColor = getNextColor();
+                // Ensure text is black on very bright backgrounds
+                const rgb = parseInt(element.style.backgroundColor.substring(1), 16); // convert rrggbb to decimal
+                const r = (rgb >> 16) & 0xff; // extract red
+                const g = (rgb >> 8) & 0xff; // extract green
+                const b = (rgb >> 0) & 0xff; // extract blue
+                const luma = 0.2126 * r + 0.7152 * g + 0.0722 * b; // per ITU-R BT.709
+                if (luma > 160) { // arbitrary threshold for "bright"
+                    element.style.color = '#000000'; // Black text
+                } else {
+                    element.style.color = '#E0E0E0'; // Cream text
+                }
+            });
+
+            document.querySelectorAll('.concept-card').forEach(element => {
+                element.style.backgroundColor = getNextColor();
+                // Ensure text is black on very bright backgrounds
+                const rgb = parseInt(element.style.backgroundColor.substring(1), 16); // convert rrggbb to decimal
+                const r = (rgb >> 16) & 0xff; // extract red
+                const g = (rgb >> 8) & 0xff; // extract green
+                const b = (rgb >> 0) & 0xff; // extract blue
+                const luma = 0.2126 * r + 0.7152 * g + 0.0722 * b; // per ITU-R BT.709
+                if (luma > 160) { // arbitrary threshold for "bright"
+                    element.style.color = '#000000'; // Black text
+                    element.querySelectorAll('p, li, a').forEach(textEl => textEl.style.color = '#000000');
+                } else {
+                    element.style.color = '#E0E0E0'; // Cream text
+                    element.querySelectorAll('p, li, a').forEach(textEl => textEl.style.color = '#E0E0E0');
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
